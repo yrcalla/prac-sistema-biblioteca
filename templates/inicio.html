@@ -1,0 +1,100 @@
+{% extends 'base.html' %}
+
+{% block contenido %}
+
+<div class="container mt-5">
+
+    <div class="p-5 mb-4 bg-primary text-white rounded">
+
+        <h1 class="display-4">
+            Sistema de Gestión Biblioteca
+        </h1>
+
+        <p class="lead">
+            Aplicación desarrollada con Flask, MySQL y Bootstrap para la gestión de libros y préstamos.
+        </p>
+
+    </div>
+
+    <div class="row">
+
+        <div class="col-md-4">
+
+            <div class="card shadow">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">
+                        📚 Gestión de Libros
+                    </h5>
+
+                    <p class="card-text">
+                        Registrar, modificar y eliminar libros.
+                    </p>
+
+                    <a href="/libros"
+                       class="btn btn-primary">
+                        Ver Libros
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card shadow">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">
+                        📝 Registro
+                    </h5>
+
+                    <p class="card-text">
+                        Añadir nuevos libros al sistema.
+                    </p>
+
+                    <a href="/registrar-libro"
+                       class="btn btn-success">
+                        Registrar Libro
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card shadow">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">
+                        🔄 Préstamos
+                    </h5>
+
+                    <p class="card-text">
+                        Administrar préstamos y devoluciones.
+                    </p>
+
+                    <a href="/prestamos"
+                       class="btn btn-warning">
+                        Ver Préstamos
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

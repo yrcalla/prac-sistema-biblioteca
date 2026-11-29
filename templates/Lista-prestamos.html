@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block contenido %}
+
+<h1 class="mt-4">Lista de Libros Prestados</h1>
+
+<table class="table table-striped table-bordered">
+
+    <thead class="table-dark">
+
+        <tr>
+            <th>ID</th>
+            <th>Libro</th>
+            <th>Estudiante</th>
+            <th>Acción</th>
+        </tr>
+
+    </thead>
+
+    <tbody id="tablaPrestamos">
+
+    </tbody>
+
+</table>
+
+<script src="{{ url_for('static', filename='biblioteca.js') }}"></script>
+
+<script>
+
+document.addEventListener('DOMContentLoaded', function(){
+
+    cargarPrestamos();
+
+});
+
+</script>
+
+{% endblock %}
